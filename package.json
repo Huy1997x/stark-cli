@@ -1,0 +1,28 @@
+{
+  "name": "stark-cli",
+  "version": "1.0.0",
+  "description": "Custom React project initializer CLI",
+  "main": "./bin/index.js",
+  "type": "module",
+  "bin": {
+    "stark": "./bin/index.js"
+  },
+  "keywords": [
+    "cli",
+    "react",
+    "vite",
+    "redux",
+    "axios",
+    "react-query",
+    "router"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cfonts": "3.3.1",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0",
+    "ora": "^8.0.1"
+  }
+}
